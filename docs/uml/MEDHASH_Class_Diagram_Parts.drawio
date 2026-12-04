@@ -1,0 +1,635 @@
+<mxfile host="Electron" pages="5">
+  <diagram id="cpart1" name="Part 1">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="1157" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t1" value="&lt;b&gt;MEDHASH UML - Part 1 - DictionaryADT and its three families&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fillColor=#1F6E6E;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="0" y="10" width="1160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="1_DictionaryADT" value="&lt;i&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;&quot;&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;DictionaryADT&amp;lt;K, V&amp;gt;&lt;/i&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="332" y="75" width="497" height="422" as="geometry" />
+        </mxCell>
+        <mxCell id="1_DictionaryADT_a" value="&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1_DictionaryADT">
+          <mxGeometry y="46" width="497" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="1_DictionaryADT_l" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="1_DictionaryADT">
+          <mxGeometry y="69" width="497" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1_DictionaryADT_o" value="+ &amp;lt;&amp;lt;destructor&amp;gt;&amp;gt; ~DictionaryADT() {virtual}&lt;br&gt;&lt;i&gt;+ insert(key : const K&amp;amp;, value : const V&amp;amp;) : bool&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ remove(key : const K&amp;amp;) : bool&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ search(key : const K&amp;amp;, result : V&amp;amp;) const : bool&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ update(key : const K&amp;amp;, newValue : const V&amp;amp;) : bool&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ display(out : ostream&amp;amp;) const : void&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ clear() : void&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ rehash(newSize : int) : bool&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ isEmpty() const : bool&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ isFull() const : bool&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getCount() const : int&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getMethodName() const : string&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getTableSize() const : int&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getLoadFactor() const : double&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getStatistics() const : const HashStatistics&amp;amp;&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getAutoRehash() const : bool&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getAllEntries() const : vector&amp;lt;pair&amp;lt;K, V&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setAutoRehash(on : bool) : void&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setShowSteps(on : bool) : void&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ displayStatistics() const : void&lt;/i&gt;&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getLongestChain() const : int {virtual}&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getOverflowCount() const : int {virtual}&lt;br&gt;+ &amp;lt;&amp;lt;friend&amp;gt;&amp;gt; operator&amp;lt;&amp;lt;(out : ostream&amp;amp;, table : const DictionaryADT&amp;amp;) : ostream&amp;amp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1_DictionaryADT">
+          <mxGeometry y="70" width="497" height="352" as="geometry" />
+        </mxCell>
+        <mxCell id="1_OpenAddressHash" value="&lt;i&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;&quot;&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;OpenAddressHash&amp;lt;K, V&amp;gt;&lt;/i&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="40" y="567" width="212" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="1_OpenAddressHash_r" value="&lt;i&gt;(details in Part 2)&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1_OpenAddressHash">
+          <mxGeometry y="46" width="212" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="1_SeparateChainingHash" value="SeparateChainingHash&amp;lt;K, V&amp;gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=2;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="292" y="567" width="589" height="318" as="geometry" />
+        </mxCell>
+        <mxCell id="1_SeparateChainingHash_a" value="- table : ChainNode&amp;lt;K, V&amp;gt;**&lt;br&gt;- tableSize, count : int&lt;br&gt;- autoRehash, showSteps : bool&lt;br&gt;- stats : HashStatistics {mutable}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1_SeparateChainingHash">
+          <mxGeometry y="32" width="589" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="1_SeparateChainingHash_l" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#9673A6;" vertex="1" parent="1_SeparateChainingHash">
+          <mxGeometry y="100" width="589" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1_SeparateChainingHash_o" value="+ &amp;lt;&amp;lt;parameterized constructor&amp;gt;&amp;gt; SeparateChainingHash(size : int = 11)&lt;br&gt;+ &amp;lt;&amp;lt;copy constructor&amp;gt;&amp;gt; SeparateChainingHash(other : const SeparateChainingHash&amp;amp;)&lt;br&gt;+ &amp;lt;&amp;lt;copy assignment&amp;gt;&amp;gt; operator=(other : const SeparateChainingHash&amp;amp;) : SeparateChainingHash&amp;amp;&lt;br&gt;+ &amp;lt;&amp;lt;destructor&amp;gt;&amp;gt; ~SeparateChainingHash()&lt;br&gt;+ insert(key : const K&amp;amp;, value : const V&amp;amp;) : bool&lt;br&gt;+ search(key : const K&amp;amp;, result : V&amp;amp;) const : bool&lt;br&gt;+ remove(key : const K&amp;amp;) : bool&amp;nbsp;&amp;nbsp; + update(key : const K&amp;amp;, newValue : const V&amp;amp;) : bool&lt;br&gt;+ display(out : ostream&amp;amp;) const : void&amp;nbsp;&amp;nbsp; + clear() : void&amp;nbsp;&amp;nbsp; + rehash(newSize : int) : bool&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getLongestChain() const : int&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getCount(), getTableSize(), getLoadFactor(), getStatistics(),&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;getAutoRehash(), getAllEntries(), getMethodName() const&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setAutoRehash(on : bool), setShowSteps(on : bool) : void&lt;br&gt;- deleteAllNodes() : void&lt;br&gt;- copyFrom(other : const SeparateChainingHash&amp;amp;) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1_SeparateChainingHash">
+          <mxGeometry y="101" width="589" height="217" as="geometry" />
+        </mxCell>
+        <mxCell id="1_BucketHash" value="BucketHash&amp;lt;K, V&amp;gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=2;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="921" y="567" width="200" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="1_BucketHash_r" value="&lt;i&gt;(details in Part 3)&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1_BucketHash">
+          <mxGeometry y="32" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="1_e0" value="" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=block;endFill=0;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="146" y="567" as="sourcePoint" />
+            <mxPoint x="510" y="497" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="146" y="532" />
+              <mxPoint x="510" y="532" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1_e1" value="" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=block;endFill=0;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="586" y="567" as="sourcePoint" />
+            <mxPoint x="586" y="497" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1_e2" value="" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=block;endFill=0;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1021" y="567" as="sourcePoint" />
+            <mxPoint x="650" y="497" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1021" y="532" />
+              <mxPoint x="650" y="532" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1_lg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="930" width="1080" height="202" as="geometry" />
+        </mxCell>
+        <mxCell id="1_lgt" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="52" y="934" width="120" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="1_elg0" value="" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=block;endFill=0;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="970" as="sourcePoint" />
+            <mxPoint x="120" y="970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1_lt0" value="Inheritance (is-a): arrow points to the parent" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="960" width="968" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="1_s1" value="&lt;i&gt;Name&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="981" width="60" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="1_lt1" value="Italic name = abstract class" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="981" width="968" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="1_c2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1004" width="40" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="1_lt2" value="Abstract base classes" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="1002" width="968" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="1_c3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1025" width="40" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="1_lt3" value="Separate chaining" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="1023" width="968" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="1_c4" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1046" width="40" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="1_lt4" value="Bucket methods" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="1044" width="968" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="1_lt5" value="+ public   - private   # protected      &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; reads a value, const      &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; changes one value" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1065" width="1040" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="1_lt6" value="&amp;lt;&amp;lt;friend&amp;gt;&amp;gt; non-member with private access      const after ( ) = does not change the object      const T&amp;amp; = no copy, read-only" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1086" width="1040" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="1_lt7" value="{mutable} = may change inside a const method      Italic = abstract / pure virtual      Underline = static" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1107" width="1040" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="cpart2" name="Part 2">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1381" pageHeight="971" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t2" value="&lt;b&gt;MEDHASH UML - Part 2 - Open Addressing&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fillColor=#1F6E6E;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="0" y="10" width="1381" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="2_OpenAddressHash" value="&lt;i&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;&quot;&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;OpenAddressHash&amp;lt;K, V&amp;gt;&lt;/i&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="421" y="75" width="539" height="422" as="geometry" />
+        </mxCell>
+        <mxCell id="2_OpenAddressHash_a" value="# table : HashEntry&amp;lt;K, V&amp;gt;*&lt;br&gt;# tableSize : int&lt;br&gt;- count, deletedCount : int&lt;br&gt;- maxLoadFactor : double&lt;br&gt;- autoRehash, showSteps : bool&lt;br&gt;- stats : HashStatistics {mutable}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="2_OpenAddressHash">
+          <mxGeometry y="46" width="539" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="2_OpenAddressHash_l" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="2_OpenAddressHash">
+          <mxGeometry y="144" width="539" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2_OpenAddressHash_o" value="+ &amp;lt;&amp;lt;parameterized constructor&amp;gt;&amp;gt; OpenAddressHash(size : int, maxLoad : double)&lt;br&gt;+ &amp;lt;&amp;lt;copy constructor&amp;gt;&amp;gt; OpenAddressHash(other : const OpenAddressHash&amp;amp;)&lt;br&gt;+ &amp;lt;&amp;lt;copy assignment&amp;gt;&amp;gt; operator=(other : const OpenAddressHash&amp;amp;) : OpenAddressHash&amp;amp;&lt;br&gt;+ &amp;lt;&amp;lt;destructor&amp;gt;&amp;gt; ~OpenAddressHash() {virtual}&lt;br&gt;+ insert(key : const K&amp;amp;, value : const V&amp;amp;) : bool&lt;br&gt;+ search(key : const K&amp;amp;, result : V&amp;amp;) const : bool&lt;br&gt;+ remove(key : const K&amp;amp;) : bool&amp;nbsp;&amp;nbsp; + update(key : const K&amp;amp;, newValue : const V&amp;amp;) : bool&lt;br&gt;+ display(out : ostream&amp;amp;) const : void&amp;nbsp;&amp;nbsp; + clear() : void&amp;nbsp;&amp;nbsp; + rehash(newSize : int) : bool&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getCount(), getTableSize(), getLoadFactor(), getStatistics(),&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;getAutoRehash(), getAllEntries() const&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setAutoRehash(on : bool), setShowSteps(on : bool) : void&lt;br&gt;&lt;i&gt;# probe(home : int, i : int, key : const K&amp;amp;) const : int&lt;/i&gt;&lt;br&gt;# printStepSize(key : const K&amp;amp;) const : void&lt;br&gt;# tableResized() : void&lt;br&gt;# hashIndex(key : const K&amp;amp;) const : int&lt;br&gt;- findIndex(key : const K&amp;amp;, comparisons : int&amp;amp;) const : int&lt;br&gt;- placeWithoutStats(key : const K&amp;amp;, value : const V&amp;amp;) : void&lt;br&gt;- copyFrom(other : const OpenAddressHash&amp;amp;) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="2_OpenAddressHash">
+          <mxGeometry y="145" width="539" height="277" as="geometry" />
+        </mxCell>
+        <mxCell id="2_LinearProbingHash" value="LinearProbingHash&amp;lt;K, V&amp;gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="40" y="567" width="413" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="2_LinearProbingHash_a" value="&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="2_LinearProbingHash">
+          <mxGeometry y="32" width="413" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="2_LinearProbingHash_l" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#82B366;" vertex="1" parent="2_LinearProbingHash">
+          <mxGeometry y="55" width="413" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2_LinearProbingHash_o" value="+ &amp;lt;&amp;lt;parameterized constructor&amp;gt;&amp;gt; LinearProbingHash(size : int = 11)&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getMethodName() const : string&lt;br&gt;# probe(home : int, i : int, key : const K&amp;amp;) const : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="2_LinearProbingHash">
+          <mxGeometry y="56" width="413" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="2_QuadraticProbingHash" value="QuadraticProbingHash&amp;lt;K, V&amp;gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="493" y="567" width="433" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="2_QuadraticProbingHash_a" value="&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="2_QuadraticProbingHash">
+          <mxGeometry y="32" width="433" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="2_QuadraticProbingHash_l" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#82B366;" vertex="1" parent="2_QuadraticProbingHash">
+          <mxGeometry y="55" width="433" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2_QuadraticProbingHash_o" value="+ &amp;lt;&amp;lt;parameterized constructor&amp;gt;&amp;gt; QuadraticProbingHash(size : int = 11)&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getMethodName() const : string&lt;br&gt;# probe(home : int, i : int, key : const K&amp;amp;) const : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="2_QuadraticProbingHash">
+          <mxGeometry y="56" width="433" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="2_DoubleHash" value="DoubleHash&amp;lt;K, V&amp;gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="965" y="567" width="376" height="153" as="geometry" />
+        </mxCell>
+        <mxCell id="2_DoubleHash_a" value="- prime : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="2_DoubleHash">
+          <mxGeometry y="32" width="376" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="2_DoubleHash_l" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#82B366;" vertex="1" parent="2_DoubleHash">
+          <mxGeometry y="55" width="376" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2_DoubleHash_o" value="+ &amp;lt;&amp;lt;parameterized constructor&amp;gt;&amp;gt; DoubleHash(size : int = 11)&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getMethodName() const : string&lt;br&gt;+ stepSize(key : const K&amp;amp;) const : int&lt;br&gt;# probe(home : int, i : int, key : const K&amp;amp;) const : int&lt;br&gt;# printStepSize(key : const K&amp;amp;) const : void&lt;br&gt;# tableResized() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="2_DoubleHash">
+          <mxGeometry y="56" width="376" height="97" as="geometry" />
+        </mxCell>
+        <mxCell id="2_e0" value="" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=block;endFill=0;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="246" y="567" as="sourcePoint" />
+            <mxPoint x="621" y="497" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="246" y="532" />
+              <mxPoint x="621" y="532" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2_e1" value="" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=block;endFill=0;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="709" y="567" as="sourcePoint" />
+            <mxPoint x="709" y="497" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2_e2" value="" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=block;endFill=0;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1153" y="567" as="sourcePoint" />
+            <mxPoint x="761" y="497" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1153" y="532" />
+              <mxPoint x="761" y="532" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2_lg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="765" width="1301" height="181" as="geometry" />
+        </mxCell>
+        <mxCell id="2_lgt" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="52" y="769" width="120" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="2_elg0" value="" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=block;endFill=0;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="805" as="sourcePoint" />
+            <mxPoint x="120" y="805" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2_lt0" value="Inheritance (is-a): arrow points to the parent" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="795" width="1189" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="2_s1" value="&lt;i&gt;Name&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="816" width="60" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="2_lt1" value="Italic name = abstract class" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="816" width="1189" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="2_c2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="70" y="839" width="40" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="2_lt2" value="Abstract base classes" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="837" width="1189" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="2_c3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="70" y="860" width="40" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="2_lt3" value="Open-addressing methods" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="858" width="1189" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="2_lt4" value="+ public   - private   # protected      &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; reads a value, const      &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; changes one value" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="879" width="1261" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="2_lt5" value="&amp;lt;&amp;lt;friend&amp;gt;&amp;gt; non-member with private access      const after ( ) = does not change the object      const T&amp;amp; = no copy, read-only" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="900" width="1261" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="2_lt6" value="{mutable} = may change inside a const method      Italic = abstract / pure virtual      Underline = static" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="921" width="1261" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="cpart3" name="Part 3">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t3" value="&lt;b&gt;MEDHASH UML - Part 3 - Bucket Hashing&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fillColor=#1F6E6E;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="0" y="10" width="1000" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3_BucketHash" value="BucketHash&amp;lt;K, V&amp;gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=2;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="40" y="75" width="541" height="423" as="geometry" />
+        </mxCell>
+        <mxCell id="3_BucketHash_a" value="# tableSize : int&lt;br&gt;- slots : HashEntry&amp;lt;K, V&amp;gt;*&lt;br&gt;- numBuckets, bucketSize : int&lt;br&gt;- overflowHead : ChainNode&amp;lt;K, V&amp;gt;*&lt;br&gt;- overflowCount, count : int&lt;br&gt;- autoRehash, showSteps : bool&lt;br&gt;- stats : HashStatistics {mutable}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="3_BucketHash">
+          <mxGeometry y="32" width="541" height="113" as="geometry" />
+        </mxCell>
+        <mxCell id="3_BucketHash_l" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#D79B00;" vertex="1" parent="3_BucketHash">
+          <mxGeometry y="145" width="541" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3_BucketHash_o" value="+ &amp;lt;&amp;lt;parameterized constructor&amp;gt;&amp;gt; BucketHash(totalSlots : int = 15, slotsPerBucket : int = 3)&lt;br&gt;+ &amp;lt;&amp;lt;copy constructor&amp;gt;&amp;gt; BucketHash(other : const BucketHash&amp;amp;)&lt;br&gt;+ &amp;lt;&amp;lt;copy assignment&amp;gt;&amp;gt; operator=(other : const BucketHash&amp;amp;) : BucketHash&amp;amp;&lt;br&gt;+ &amp;lt;&amp;lt;destructor&amp;gt;&amp;gt; ~BucketHash() {virtual}&lt;br&gt;+ insert(key : const K&amp;amp;, value : const V&amp;amp;) : bool&lt;br&gt;+ search(key : const K&amp;amp;, result : V&amp;amp;) const : bool&lt;br&gt;+ remove(key : const K&amp;amp;) : bool&amp;nbsp;&amp;nbsp; + update(key : const K&amp;amp;, newValue : const V&amp;amp;) : bool&lt;br&gt;+ display(out : ostream&amp;amp;) const : void&amp;nbsp;&amp;nbsp; + clear() : void&amp;nbsp;&amp;nbsp; + rehash(newSize : int) : bool&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getOverflowCount() const : int&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getCount(), getTableSize(), getLoadFactor(), getStatistics(),&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;getAutoRehash(), getAllEntries(), getMethodName() const&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setAutoRehash(on : bool), setShowSteps(on : bool) : void&lt;br&gt;# homeSlot(key : const K&amp;amp;) const : int {virtual}&lt;br&gt;# slotInBucket(home : int, j : int) const : int&lt;br&gt;- contains(key : const K&amp;amp;) const : bool&lt;br&gt;- placeWithoutStats(key : const K&amp;amp;, value : const V&amp;amp;) : void&lt;br&gt;- deleteOverflow() : void&lt;br&gt;- copyFrom(other : const BucketHash&amp;amp;) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="3_BucketHash">
+          <mxGeometry y="146" width="541" height="277" as="geometry" />
+        </mxCell>
+        <mxCell id="3_AlternateBucketHash" value="AlternateBucketHash&amp;lt;K, V&amp;gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=2;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="83" y="568" width="455" height="123" as="geometry" />
+        </mxCell>
+        <mxCell id="3_AlternateBucketHash_a" value="&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="3_AlternateBucketHash">
+          <mxGeometry y="32" width="455" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="3_AlternateBucketHash_l" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#D79B00;" vertex="1" parent="3_AlternateBucketHash">
+          <mxGeometry y="55" width="455" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3_AlternateBucketHash_o" value="+ &amp;lt;&amp;lt;parameterized constructor&amp;gt;&amp;gt; AlternateBucketHash(totalSlots : int = 15,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;slotsPerBucket : int = 3)&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getMethodName() const : string&lt;br&gt;# homeSlot(key : const K&amp;amp;) const : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="3_AlternateBucketHash">
+          <mxGeometry y="56" width="455" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="3_e0" value="" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=block;endFill=0;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="311" y="568" as="sourcePoint" />
+            <mxPoint x="311" y="498" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3_lg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="736" width="920" height="139" as="geometry" />
+        </mxCell>
+        <mxCell id="3_lgt" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="52" y="740" width="120" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="3_elg0" value="" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=block;endFill=0;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="776" as="sourcePoint" />
+            <mxPoint x="120" y="776" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3_lt0" value="Inheritance (is-a): arrow points to the parent" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="766" width="808" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3_c1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="70" y="789" width="40" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="3_lt1" value="Bucket methods" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="787" width="808" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3_lt2" value="+ public   - private   # protected      &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; reads a value, const      &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; changes one value" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="808" width="880" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3_lt3" value="&amp;lt;&amp;lt;friend&amp;gt;&amp;gt; non-member with private access      const after ( ) = does not change the object      const T&amp;amp; = no copy, read-only" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="829" width="880" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3_lt4" value="{mutable} = may change inside a const method      Italic = abstract / pure virtual      Underline = static" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="850" width="880" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="cpart4" name="Part 4">
+    <mxGraphModel dx="1529" dy="928" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1701" pageHeight="1361" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t4" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fillColor=#1F6E6E;fontColor=#FFFFFF;" value="&lt;b&gt;MEDHASH UML - Part 4 - MedicalHashApplication and its five connections&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="1701" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="4_RandomPatientGenerator" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;swimlaneFillColor=#FFFFFF;" value="RandomPatientGenerator" vertex="1">
+          <mxGeometry height="138" width="439" x="72" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="4_RandomPatientGenerator_a" parent="4_RandomPatientGenerator" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- engine : mt19937&lt;br&gt;- duplicatesFound : int" vertex="1">
+          <mxGeometry height="38" width="439" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="4_RandomPatientGenerator_l" parent="4_RandomPatientGenerator" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#B85450;" value="" vertex="1">
+          <mxGeometry height="1" width="439" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="4_RandomPatientGenerator_o" parent="4_RandomPatientGenerator" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ &amp;lt;&amp;lt;constructor&amp;gt;&amp;gt; RandomPatientGenerator()&lt;br&gt;+ generate(n : int, usedIDs : const vector&amp;lt;int&amp;gt;&amp;amp;) : vector&amp;lt;PatientRecord&amp;gt;&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getDuplicatesFound() const : int&lt;br&gt;- randomInt(low : int, high : int) : int" vertex="1">
+          <mxGeometry height="67" width="439" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="4_MedicalHashApplication" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=2;swimlaneFillColor=#FFFFFF;" value="MedicalHashApplication" vertex="1">
+          <mxGeometry height="393" width="534" x="652" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="4_MedicalHashApplication_a" parent="4_MedicalHashApplication" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- dictionary : DictionaryADT&amp;lt;int, PatientRecord&amp;gt;*&lt;br&gt;- strategy : int&lt;br&gt;- generator : RandomPatientGenerator" vertex="1">
+          <mxGeometry height="53" width="534" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="4_MedicalHashApplication_l" parent="4_MedicalHashApplication" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#D6B656;" value="" vertex="1">
+          <mxGeometry height="1" width="534" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="4_MedicalHashApplication_o" parent="4_MedicalHashApplication" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ &amp;lt;&amp;lt;constructor&amp;gt;&amp;gt; MedicalHashApplication()&lt;br&gt;+ &amp;lt;&amp;lt;destructor&amp;gt;&amp;gt; ~MedicalHashApplication()&lt;br&gt;+ &amp;lt;&amp;lt;copy constructor&amp;gt;&amp;gt; MedicalHashApplication(const MedicalHashApplication&amp;amp;) = delete&lt;br&gt;+ &amp;lt;&amp;lt;copy assignment&amp;gt;&amp;gt; operator=(const MedicalHashApplication&amp;amp;) = delete&lt;br&gt;+ run() : void&lt;br&gt;- applicationMenu() : void&lt;br&gt;- addPatient(), searchPatient(), updatePatient(), deletePatient() : void&lt;br&gt;- showCount() const : void&lt;br&gt;- generateRandom(), changeStrategy(), rehashMenu(), clearDatabase() : void&lt;br&gt;- testCopyConstructor(), testAssignmentOperator() : void&lt;br&gt;- copyTest&amp;lt;TableType&amp;gt;(), assignTest&amp;lt;TableType&amp;gt;() : void&lt;br&gt;- compareCurrentData(), compareWithNewData() : void&lt;br&gt;- runComparison(data : const vector&amp;lt;PatientRecord&amp;gt;&amp;amp;, size : int) : void&lt;br&gt;- currentIDs() const : vector&amp;lt;int&amp;gt;&lt;br&gt;&lt;u&gt;- createTable(choice : int, size : int, bucketSize : int) : DictionaryADT* {static}&lt;/u&gt;&lt;br&gt;&lt;u&gt;- askTableSize(choice : int) : int {static}&lt;/u&gt;&lt;br&gt;&lt;u&gt;- askBucketSize(choice : int) : int {static}&lt;/u&gt;&lt;br&gt;&lt;u&gt;- askPatientDetails(id : int) : PatientRecord {static}&lt;/u&gt;&lt;br&gt;&lt;u&gt;- contains(table : const DictionaryADT&amp;amp;, id : int) : bool {static}&lt;/u&gt;&lt;br&gt;&lt;u&gt;- idsOf(data : const vector&amp;lt;PatientRecord&amp;gt;&amp;amp;) : vector&amp;lt;int&amp;gt; {static}&lt;/u&gt;" vertex="1">
+          <mxGeometry height="307" width="534" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="4_main" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=2;swimlaneFillColor=#FFFFFF;" value="&lt;span style=&quot;font-weight:normal;font-size:10px;&quot;&gt;&amp;lt;&amp;lt;function&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;main()" vertex="1">
+          <mxGeometry height="107" width="314" x="1322" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="4_main_a" parent="4_main" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&amp;nbsp;" vertex="1">
+          <mxGeometry height="23" width="314" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="4_main_l" parent="4_main" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#D6B656;" value="" vertex="1">
+          <mxGeometry height="1" width="314" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="4_main_o" parent="4_main" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ main() : int&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;creates a MedicalHashApplication and calls run()" vertex="1">
+          <mxGeometry height="37" width="314" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="4_PatientRecord" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;swimlaneFillColor=#FFFFFF;" value="PatientRecord" vertex="1">
+          <mxGeometry height="468" width="502" x="40" y="558" as="geometry" />
+        </mxCell>
+        <mxCell id="4_PatientRecord_a" parent="4_PatientRecord" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- patientID : int&lt;br&gt;- firstName : string&lt;br&gt;- lastName : string&lt;br&gt;- age : int&lt;br&gt;- bloodType : string&lt;br&gt;- diagnosisCode : string&lt;br&gt;- priorityLevel : int" vertex="1">
+          <mxGeometry height="113" width="502" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="4_PatientRecord_l" parent="4_PatientRecord" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#B85450;" value="" vertex="1">
+          <mxGeometry height="1" width="502" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="4_PatientRecord_o" parent="4_PatientRecord" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ &amp;lt;&amp;lt;constructor&amp;gt;&amp;gt; PatientRecord()&lt;br&gt;+ &amp;lt;&amp;lt;parameterized constructor&amp;gt;&amp;gt; PatientRecord(id : int, first : const string&amp;amp;,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;last : const string&amp;amp;, patientAge : int, blood : const string&amp;amp;,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;diagnosis : const string&amp;amp;, priority : int)&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getPatientID() const : int&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getFirstName() const : string&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getLastName() const : string&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getAge() const : int&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getBloodType() const : string&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getDiagnosisCode() const : string&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getPriorityLevel() const : int&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setPatientID(id : int) : void&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setFirstName(first : const string&amp;amp;) : void&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setLastName(last : const string&amp;amp;) : void&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setAge(patientAge : int) : void&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setBloodType(blood : const string&amp;amp;) : void&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setDiagnosisCode(diagnosis : const string&amp;amp;) : void&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setPriorityLevel(priority : int) : void&lt;br&gt;+ display() const : void&lt;br&gt;+ toCSV() const : string&lt;br&gt;+ &amp;lt;&amp;lt;friend&amp;gt;&amp;gt; operator&amp;lt;&amp;lt;(out : ostream&amp;amp;, record : const PatientRecord&amp;amp;) : ostream&amp;amp;" vertex="1">
+          <mxGeometry height="322" width="502" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="4_DictionaryADT" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;swimlaneFillColor=#FFFFFF;" value="&lt;i&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;&quot;&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;DictionaryADT&amp;lt;K, V&amp;gt;&lt;/i&gt;" vertex="1">
+          <mxGeometry height="68" width="200" x="819" y="558" as="geometry" />
+        </mxCell>
+        <mxCell id="4_HashStatistics" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;swimlaneFillColor=#FFFFFF;" value="HashStatistics" vertex="1">
+          <mxGeometry height="318" width="366" x="1296" y="558" as="geometry" />
+        </mxCell>
+        <mxCell id="4_HashStatistics_a" parent="4_HashStatistics" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- insertions, collisions : int&lt;br&gt;- totalProbes, maxProbes : int&lt;br&gt;- successfulSearches, successfulComparisons : int&lt;br&gt;- unsuccessfulSearches, unsuccessfulComparisons : int&lt;br&gt;- rehashes : int" vertex="1">
+          <mxGeometry height="83" width="366" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="4_HashStatistics_l" parent="4_HashStatistics" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#B85450;" value="" vertex="1">
+          <mxGeometry height="1" width="366" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="4_HashStatistics_o" parent="4_HashStatistics" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ &amp;lt;&amp;lt;constructor&amp;gt;&amp;gt; HashStatistics()&lt;br&gt;+ reset() : void&lt;br&gt;+ recordInsert(probes : int, collided : bool) : void&lt;br&gt;+ recordSearch(found : bool, comparisons : int) : void&lt;br&gt;+ recordRehash() : void&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getCollisions() const : int&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getMaxProbes() const : int&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getRehashes() const : int&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getAverageProbes() const : double&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getAverageSuccessful() const : double&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getAverageUnsuccessful() const : double&lt;br&gt;+ display(method : const string&amp;amp;, records : int, tableSize : int,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;loadFactor : double) const : void" vertex="1">
+          <mxGeometry height="202" width="366" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="4_e0" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=open;endFill=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1322" y="97" as="sourcePoint" />
+            <mxPoint x="1186" y="97" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4_e1" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="652" y="97" as="sourcePoint" />
+            <mxPoint x="510" y="97" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4_e2" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="919" y="468" as="sourcePoint" />
+            <mxPoint x="919" y="558" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4_e3" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="291" y="213" as="sourcePoint" />
+            <mxPoint x="291" y="558" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4_lb3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="Create" vertex="1">
+          <mxGeometry height="20" width="80" x="285" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="4_e4" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="542" y="580" as="sourcePoint" />
+            <mxPoint x="819" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4_lb4" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="stored in" vertex="1">
+          <mxGeometry height="20" width="80" x="640" y="557" as="geometry" />
+        </mxCell>
+        <mxCell id="4_e5" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1019" y="580" as="sourcePoint" />
+            <mxPoint x="1296" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4_lb5" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="Use" vertex="1">
+          <mxGeometry height="20" width="80" x="1117" y="557" as="geometry" />
+        </mxCell>
+        <mxCell id="4_m0" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="1290" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="4_m1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="1178" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="4_m2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="602" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="4_m3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="502" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="4_m4" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="913" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="4_m5" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="913" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="4_m6" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="257" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="4_m7" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="40" x="249" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="4_m8" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="40" x="542" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="4_m9" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="785" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="4_m10" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="1011" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="4_m11" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="1262" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="4_lg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="265" width="1621" x="40" y="1071" as="geometry" />
+        </mxCell>
+        <mxCell id="4_lgt" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;b&gt;Legend&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="120" x="52" y="1075" as="geometry" />
+        </mxCell>
+        <mxCell id="4_elg0" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="1111" as="sourcePoint" />
+            <mxPoint x="120" y="1111" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4_lt0" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Composition (owns): diamond on the owner" vertex="1">
+          <mxGeometry height="20" width="1509" x="132" y="1101" as="geometry" />
+        </mxCell>
+        <mxCell id="4_elg1" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="1132" as="sourcePoint" />
+            <mxPoint x="120" y="1132" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4_lt1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Dependency (uses / creates / stored in)" vertex="1">
+          <mxGeometry height="20" width="1509" x="132" y="1122" as="geometry" />
+        </mxCell>
+        <mxCell id="4_elg2" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=open;endFill=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="1153" as="sourcePoint" />
+            <mxPoint x="120" y="1153" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4_lt2" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Association (main starts the app)" vertex="1">
+          <mxGeometry height="20" width="1509" x="132" y="1143" as="geometry" />
+        </mxCell>
+        <mxCell id="4_s3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="&lt;b&gt;1 / 0..*&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="60" x="60" y="1164" as="geometry" />
+        </mxCell>
+        <mxCell id="4_lt3" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Multiplicity: 1 = exactly one, 0..1 = zero or one, 0..* = zero or many" vertex="1">
+          <mxGeometry height="20" width="1509" x="132" y="1164" as="geometry" />
+        </mxCell>
+        <mxCell id="4_s4" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="&lt;i&gt;Name&lt;/i&gt;" vertex="1">
+          <mxGeometry height="20" width="60" x="60" y="1185" as="geometry" />
+        </mxCell>
+        <mxCell id="4_lt4" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Italic name = abstract class" vertex="1">
+          <mxGeometry height="20" width="1509" x="132" y="1185" as="geometry" />
+        </mxCell>
+        <mxCell id="4_c5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="16" width="40" x="70" y="1208" as="geometry" />
+        </mxCell>
+        <mxCell id="4_lt5" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Data and statistics" vertex="1">
+          <mxGeometry height="20" width="1509" x="132" y="1206" as="geometry" />
+        </mxCell>
+        <mxCell id="4_c6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="16" width="40" x="70" y="1229" as="geometry" />
+        </mxCell>
+        <mxCell id="4_lt6" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Application" vertex="1">
+          <mxGeometry height="20" width="1509" x="132" y="1227" as="geometry" />
+        </mxCell>
+        <mxCell id="4_c7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="16" width="40" x="70" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="4_lt7" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Abstract base classes" vertex="1">
+          <mxGeometry height="20" width="1509" x="132" y="1248" as="geometry" />
+        </mxCell>
+        <mxCell id="4_lt8" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="+ public   - private   # protected      &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; reads a value, const      &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; changes one value" vertex="1">
+          <mxGeometry height="20" width="1581" x="60" y="1269" as="geometry" />
+        </mxCell>
+        <mxCell id="4_lt9" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="&amp;lt;&amp;lt;friend&amp;gt;&amp;gt; non-member with private access      const after ( ) = does not change the object      const T&amp;amp; = no copy, read-only" vertex="1">
+          <mxGeometry height="20" width="1581" x="60" y="1290" as="geometry" />
+        </mxCell>
+        <mxCell id="4_lt10" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="{mutable} = may change inside a const method      Italic = abstract / pure virtual      Underline = static" vertex="1">
+          <mxGeometry height="20" width="1581" x="60" y="1311" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="cpart5" name="Part 5">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1153" pageHeight="533" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t5" value="&lt;b&gt;MEDHASH UML - Part 5 - Building Blocks (used inside the hash tables)&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fillColor=#1F6E6E;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="0" y="10" width="1153" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="5_HashEntry" value="HashEntry&amp;lt;K, V&amp;gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#D0E9EC;strokeColor=#3E8E95;strokeWidth=2;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="40" y="75" width="388" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="5_HashEntry_a" value="- key : K&lt;br&gt;- value : V&lt;br&gt;- state : SlotState" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="5_HashEntry">
+          <mxGeometry y="32" width="388" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="5_HashEntry_l" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#3E8E95;" vertex="1" parent="5_HashEntry">
+          <mxGeometry y="85" width="388" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5_HashEntry_o" value="+ &amp;lt;&amp;lt;constructor&amp;gt;&amp;gt; HashEntry()&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getKey() const : const K&amp;amp;&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getValue() const : const V&amp;amp;&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getState() const : SlotState&lt;br&gt;+ isOccupied() const : bool&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; fill(newKey : const K&amp;amp;, newValue : const V&amp;amp;) : void&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setValue(newValue : const V&amp;amp;) : void&lt;br&gt;+ markDeleted() : void&lt;br&gt;+ makeEmpty() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="5_HashEntry">
+          <mxGeometry y="86" width="388" height="142" as="geometry" />
+        </mxCell>
+        <mxCell id="5_ChainNode" value="ChainNode&amp;lt;K, V&amp;gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#D0E9EC;strokeColor=#3E8E95;strokeWidth=2;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="508" y="75" width="515" height="183" as="geometry" />
+        </mxCell>
+        <mxCell id="5_ChainNode_a" value="- key : K&lt;br&gt;- value : V&lt;br&gt;- next : ChainNode*" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="5_ChainNode">
+          <mxGeometry y="32" width="515" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="5_ChainNode_l" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#3E8E95;" vertex="1" parent="5_ChainNode">
+          <mxGeometry y="85" width="515" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5_ChainNode_o" value="+ &amp;lt;&amp;lt;parameterized constructor&amp;gt;&amp;gt; ChainNode(newKey : const K&amp;amp;, newValue : const V&amp;amp;)&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getKey() const : const K&amp;amp;&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getValue() const : const V&amp;amp;&lt;br&gt;+ &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; getNext() const : ChainNode*&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setValue(newValue : const V&amp;amp;) : void&lt;br&gt;+ &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; setNext(node : ChainNode*) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="5_ChainNode">
+          <mxGeometry y="86" width="515" height="97" as="geometry" />
+        </mxCell>
+        <mxCell id="5_e0" value="" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1023" y="95" as="sourcePoint" />
+            <mxPoint x="1023" y="125" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1053" y="95" />
+              <mxPoint x="1053" y="125" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5_lb0" value="next" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1035" y="100" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="5_m0" value="0..1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1015" y="126" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="5_lg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="348" width="1073" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="5_lgt" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="52" y="352" width="120" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="5_elg0" value="" style="html=1;rounded=0;edgeStyle=none;strokeWidth=1.5;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="388" as="sourcePoint" />
+            <mxPoint x="120" y="388" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5_lt0" value="Association: each ChainNode points to the next node (next)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="378" width="961" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="5_s1" value="&lt;b&gt;1 / 0..*&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="399" width="60" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="5_lt1" value="Multiplicity: 1 = exactly one, 0..1 = zero or one, 0..* = zero or many" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="399" width="961" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="5_c2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D0E9EC;strokeColor=#3E8E95;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="70" y="422" width="40" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="5_lt2" value="Building blocks (slots and nodes)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="132" y="420" width="961" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="5_lt3" value="+ public   - private   # protected      &amp;lt;&amp;lt;getter&amp;gt;&amp;gt; reads a value, const      &amp;lt;&amp;lt;setter&amp;gt;&amp;gt; changes one value" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="441" width="1033" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="5_lt4" value="&amp;lt;&amp;lt;friend&amp;gt;&amp;gt; non-member with private access      const after ( ) = does not change the object      const T&amp;amp; = no copy, read-only" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="462" width="1033" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="5_lt5" value="{mutable} = may change inside a const method      Italic = abstract / pure virtual      Underline = static" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="483" width="1033" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
